@@ -1,0 +1,19 @@
+{
+    "compilerOptions": {
+      "baseUrl": "src",
+      "paths": {
+        "@components/*": ["components/*"],
+        "@superComponents/*": ["superComponents/*"],
+        "@services/*": ["services/*"],
+        "@store/*": ["store/*"],
+        "@hoc/*": ["hoc/*"],
+        "@hooks/*": ["hooks/*"],
+        "@assets/*": ["assets/*"],
+        "@utils/*": ["utils/*"],
+        "@constants/*": ["constants/*"],
+        "@pages/*": ["pages/*"]
+      }
+    },
+    "include": ["src"]
+  }
+  
